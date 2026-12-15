@@ -4,13 +4,8 @@
 Python · SQL · User Behavior Analytics · Customer Segmentation
 
 <a href="mailto:elifinne02@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-</div>About Me
-데이터 속 패턴을 비즈니스 맥락에서 해석하고, 의사결정에 활용할 수 있는 인사이트로 연결하는 데이터 분석가를 지향합니다.
-- 사용자 행동 분석 — 퍼널과 행동 루프를 정의하고, 참여·이탈·결제 전환의 개선 지점을 찾습니다.
-- 고객 세분화 — RFM과 행동 데이터를 활용해 목적에 맞는 고객군을 정의하고, 타깃별 전략을 제안합니다.
-- 분석 결과 전달 — 시각화와 대시보드로 핵심 지표를 전달하고, 실행 방안과 검증할 가설을 정리합니다.
-- 협업과 조율 — 7개월간 부트캠프 팀장으로 활동하며 팀원의 의견과 프로젝트 일정을 조율했습니다.
-Tech Stack
+
+Tech Stack https://www.python.org/community/logos/
 구분	기술 및 도구
 Data Analysis	Python · pandas · NumPy · SQL(MySQL, BigQuery)
 Visualization	Matplotlib · Seaborn · Plotly · Tableau · Looker Studio
